@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تطبيقات أحمد غيضان — كل تطبيقاتي في مكان واحد</title>
+<meta name="description" content="كل تطبيقات أحمد غيضان المجانية في مكان واحد: دوايا، WalletWise، شارِك، خطوة، تقسيمة، فكرني هنا، Vela، تسبيح. خفيفة وبسيطة وبياناتك على موبايلك.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="تطبيقات أحمد غيضان — كل تطبيقاتي في مكان واحد">
+<meta property="og:description" content="دوايا، WalletWise، شارِك، خطوة، تقسيمة، فكرني هنا، Vela، تسبيح. تطبيقات مجانية خفيفة وبياناتك على موبايلك.">
+<meta property="og:url" content="https://ghidan1.github.io/apps/">
+<meta property="og:image" content="https://ghidan1.github.io/apps/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ghidan1.github.io/apps/og.jpg">
+<link rel="icon" href="icons/dawaya.png">
+<style>
+:root{--ink:#17352a;--muted:#637a6e;--green:#0a6e4e;--bg:#eef5f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,'Segoe UI',Tahoma,sans-serif;color:var(--ink);background:radial-gradient(900px 500px at 85% -5%,#cdeeda,transparent),radial-gradient(800px 500px at 0 20%,#dcecf7,transparent),var(--bg);line-height:1.7;overflow-x:hidden}
+header{position:relative;overflow:hidden;text-align:center;color:#fff;padding:58px 20px 52px;background:linear-gradient(135deg,#075c40,#0a6e4e 45%,#12855e 75%,#0a4d7a);background-size:220% 220%;animation:heroShift 14s ease-in-out infinite alternate}
+@keyframes heroShift{from{background-position:0 50%}to{background-position:100% 50%}}
+.blob{position:absolute;border-radius:50%;background:rgba(255,255,255,.13);filter:blur(2px);animation:floaty 8s ease-in-out infinite}
+.blob.b1{width:260px;height:260px;top:-90px;inset-inline-start:4%}.blob.b2{width:170px;height:170px;bottom:-60px;inset-inline-end:8%;animation-delay:-3s}.blob.b3{width:90px;height:90px;top:34%;inset-inline-end:22%;animation-delay:-5s}
+@keyframes floaty{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-24px) scale(1.06)}}
+.lang{position:absolute;top:16px;inset-inline-end:16px;z-index:3;background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:7px 16px;font-size:15px;font-weight:700;cursor:pointer}
+h1{position:relative;margin:0;font-size:clamp(38px,7vw,64px);line-height:1.25;text-shadow:0 8px 30px rgba(0,0,0,.25)}
+header p{position:relative;margin:10px auto 0;max-width:720px;font-size:19px;opacity:.96}
+.heroIcons{position:relative;display:flex;justify-content:center;gap:12px;margin-top:26px;flex-wrap:wrap}
+.heroIcons img{width:58px;height:58px;border-radius:16px;box-shadow:0 12px 26px rgba(0,0,0,.28);animation:bob 3.6s ease-in-out infinite;cursor:pointer;transition:transform .25s}
+.heroIcons img:hover{transform:translateY(-8px) scale(1.12) rotate(-4deg)}
+.heroIcons img:nth-child(2n){animation-delay:-1.2s}.heroIcons img:nth-child(3n){animation-delay:-2.1s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+main{max-width:1120px;margin:0 auto;padding:28px 16px 10px}
+.filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:4px 0 24px}
+.filters button{border:1px solid #c9dfd2;background:#fff;color:var(--green);border-radius:999px;padding:9px 22px;font-size:16px;font-weight:800;cursor:pointer;transition:all .25s}
+.filters button:hover{transform:translateY(-2px)}.filters button.on{background:var(--green);color:#fff;box-shadow:0 10px 22px rgba(10,110,78,.28)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;perspective:1200px}
+.card{position:relative;overflow:hidden;background:#fff;border:1px solid #d9eadf;border-radius:28px;padding:26px 22px 22px;text-align:center;cursor:pointer;box-shadow:0 10px 26px rgba(10,110,78,.10);opacity:0;transform:translateY(34px) scale(.96);animation:enter .7s cubic-bezier(.2,.9,.25,1.2) forwards;transition:transform .35s,box-shadow .35s,opacity .3s}
+.card:nth-child(2){animation-delay:.07s}.card:nth-child(3){animation-delay:.14s}.card:nth-child(4){animation-delay:.21s}.card:nth-child(5){animation-delay:.28s}.card:nth-child(6){animation-delay:.35s}.card:nth-child(7){animation-delay:.42s}.card:nth-child(8){animation-delay:.49s}
+@keyframes enter{to{opacity:1;transform:translateY(0) scale(1)}}
+.card:before{content:"";position:absolute;inset:0;background:linear-gradient(160deg,var(--soft),transparent 55%);opacity:.85;pointer-events:none}
+.card:after{content:"";position:absolute;top:-60%;inset-inline-start:-80%;width:55%;height:220%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.65),transparent);transform:rotate(18deg);transition:inset-inline-start .7s;pointer-events:none}
+.card:hover{transform:translateY(-10px) rotateX(4deg) rotateY(-3deg) scale(1.02);box-shadow:0 26px 48px color-mix(in srgb,var(--c) 32%,transparent)}
+.card:hover:after{inset-inline-start:130%}
+.card.hide{display:none}
+.card img{position:relative;width:96px;height:96px;border-radius:26px;box-shadow:0 16px 32px color-mix(in srgb,var(--c) 35%,transparent);animation:bob 4.2s ease-in-out infinite}
+.card h2{position:relative;margin:14px 0 2px;font-size:27px;color:var(--c)}
+.card p{position:relative;margin:0;color:#42564d;min-height:56px}
+.tag{position:relative;display:inline-block;margin-top:10px;background:var(--soft);color:var(--c);border-radius:999px;padding:3px 14px;font-size:13px;font-weight:800}
+.actions{position:relative;display:flex;gap:10px;margin-top:16px}
+.actions a{flex:1;text-decoration:none;font-weight:800;border-radius:999px;padding:11px 8px;transition:transform .2s,box-shadow .2s}
+.actions a:hover{transform:translateY(-2px)}
+.dl{background:var(--c);color:#fff;box-shadow:0 10px 20px color-mix(in srgb,var(--c) 35%,transparent)}
+.page{background:#fff;color:var(--c);border:1.5px solid var(--c)}
+footer{text-align:center;color:var(--muted);padding:34px 20px 44px}
+/* Modal */
+.overlay{position:fixed;inset:0;z-index:50;background:rgba(10,35,27,.55);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px}
+.overlay.open{display:flex}
+.modal{width:min(680px,100%);max-height:92vh;overflow:auto;background:#fff;border-radius:32px;box-shadow:0 34px 80px rgba(0,0,0,.35);animation:pop .45s cubic-bezier(.2,1.4,.3,1)}
+@keyframes pop{from{opacity:0;transform:translateY(50px) scale(.92)}to{opacity:1;transform:none}}
+.scene{position:relative;height:250px;overflow:hidden;background:linear-gradient(150deg,var(--c),var(--c2));color:#fff}
+.scene .ring{position:absolute;border:2px solid rgba(255,255,255,.35);border-radius:50%;animation:pulse 3s ease-out infinite}
+.ring.r1{width:170px;height:170px;top:40px;inset-inline-start:calc(50% - 85px)}
+.ring.r2{width:270px;height:270px;top:-10px;inset-inline-start:calc(50% - 135px);animation-delay:-1s}
+.ring.r3{width:380px;height:380px;top:-65px;inset-inline-start:calc(50% - 190px);animation-delay:-2s}
+@keyframes pulse{0%{transform:scale(.75);opacity:.9}100%{transform:scale(1.18);opacity:0}}
+.sceneIcon{position:absolute;top:52px;inset-inline-start:calc(50% - 62px);width:124px;height:124px;border-radius:34px;box-shadow:0 24px 48px rgba(0,0,0,.35);animation:iconDance 3.4s ease-in-out infinite}
+@keyframes iconDance{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-16px) rotate(3deg) scale(1.05)}}
+.floatChip{position:absolute;background:rgba(255,255,255,.94);color:var(--c);font-weight:800;border-radius:999px;padding:7px 16px;box-shadow:0 12px 24px rgba(0,0,0,.22);animation:chipFloat 3.8s ease-in-out infinite;white-space:nowrap}
+.floatChip.f1{top:42px;inset-inline-start:6%}.floatChip.f2{top:96px;inset-inline-end:6%;animation-delay:-1.3s}.floatChip.f3{bottom:34px;inset-inline-start:10%;animation-delay:-2.2s}.floatChip.f4{bottom:34px;inset-inline-end:10%;animation-delay:-.7s}
+@keyframes chipFloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-13px) rotate(2deg)}}
+.spark{position:absolute;width:10px;height:10px;border-radius:50%;background:#fff;opacity:.85;animation:sparkle 2.6s ease-in-out infinite}
+@keyframes sparkle{0%,100%{transform:scale(.4);opacity:.25}50%{transform:scale(1.5);opacity:1}}
+.modalBody{padding:24px 28px 28px;text-align:center}
+.modalBody h2{margin:0;font-size:36px;color:var(--c)}
+.modalBody .desc{color:#42564d;font-size:18px;margin:6px auto 16px;max-width:520px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0 22px}
+.features div{background:var(--soft);border-radius:18px;padding:14px 10px;font-weight:700;color:var(--ink);animation:enter .55s both}
+.features div:nth-child(2){animation-delay:.08s}.features div:nth-child(3){animation-delay:.16s}.features div:nth-child(4){animation-delay:.24s}
+.modalActions{display:flex;gap:12px;flex-wrap:wrap}.modalActions a{flex:1;min-width:180px;text-decoration:none;font-weight:800;font-size:18px;border-radius:999px;padding:14px}
+.closeBtn{position:absolute;top:14px;inset-inline-end:14px;z-index:2;width:44px;height:44px;border:none;border-radius:50%;background:rgba(255,255,255,.92);color:var(--c);font-size:22px;font-weight:900;cursor:pointer;transition:transform .25s}.closeBtn:hover{transform:rotate(90deg) scale(1.08)}
+.navBtns{display:flex;justify-content:space-between;margin-top:18px}.navBtns button{border:none;background:var(--soft);color:var(--c);border-radius:999px;padding:9px 20px;font-weight:800;cursor:pointer}
+@media(max-width:560px){.floatChip.f3,.floatChip.f4{display:none}.scene{height:225px}.card p{min-height:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+<button class="lang" id="langBtn">🌐 English</button>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<h1 data-en="Ahmed Ghidan Apps">تطبيقات أحمد غيضان</h1>
+<p data-en="All my free apps in one place — light, simple, and your data stays on your phone. Tap any card to see it come alive.">كل تطبيقاتي المجانية في مكان واحد، خفيفة وبسيطة وبياناتك على موبايلك. دوس على أي كارت وشوفه بيتحرك قدامك.</p>
+<div class="heroIcons" id="heroIcons"></div>
+</header>
+<main>
+<div class="filters" id="filters"></div>
+<div class="grid" id="grid"></div>
+</main>
+<footer><span data-en="© 2026 Ahmed Ghidan · Made with love in Egypt">© 2026 أحمد غيضان · صُنع بحب في مصر</span></footer>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true">
+<div class="modal" id="modal">
+<div class="scene" id="scene">
+<button class="closeBtn" id="closeBtn" aria-label="إغلاق">✕</button>
+<div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+<img class="sceneIcon" id="sceneIcon" alt="">
+<div class="floatChip f1" id="chip1"></div><div class="floatChip f2" id="chip2"></div>
+<div class="floatChip f3" id="chip3"></div><div class="floatChip f4" id="chip4"></div>
+</div>
+<div class="modalBody">
+<h2 id="mTitle"></h2><p class="desc" id="mDesc"></p>
+<div class="features" id="mFeatures"></div>
+<div class="modalActions">
+<a class="dl" id="mDownload" href="#" data-en="⬇ Download app">⬇ تحميل التطبيق</a>
+<a class="page" id="mPage" href="#" target="_blank" rel="noopener" data-en="App page">صفحة التطبيق</a>
+</div>
+<div class="navBtns"><button id="prevBtn" data-en="› Previous">› السابق</button><button id="nextBtn" data-en="Next ‹">التالي ‹</button></div>
+</div>
+</div>
+</div>
+<script>
+const APPS=[
+{id:'dawaya',cat:'health',c:'#0a4d7a',c2:'#1283c4',soft:'#e1f0f8',icon:'icons/dawaya.png',
+ ar:{name:'دوايا',desc:'متابع أدوية وتذكير جرعات بسيط وهادي',tag:'صحة',chips:['ميعاد الجرعة','أخدتها ✓','أجلها','مخزون قرب يخلص'],features:['تنبيهات مرنة ومتكررة','سجل التزام أسبوعي','ودجت تفاعلي','8 سمات وتحديث تلقائي']},
+ en:{name:'Dawaya',desc:'A calm medication and dose reminder tracker',tag:'Health',chips:['Dose time','Taken ✓','Snooze','Low stock'],features:['Flexible repeating reminders','Weekly adherence log','Interactive widget','8 themes and auto-update']},
+ download:'https://github.com/Ghidan1/dawaya/releases/latest/download/Dawaya.apk',page:'https://ghidan1.github.io/dawaya/'},
+{id:'walletwise',cat:'money',c:'#0a6e4e',c2:'#12855e',soft:'#dff0e8',icon:'icons/walletwise.png',
+ ar:{name:'WalletWise',desc:'مصاريف وحسابات وأقساط في مكان واحد',tag:'فلوس',chips:['رسالة بنكية','قسط الشهر','رصيد الحساب','8 سمات'],features:['حسابات منفصلة','إضافة من رسالة بنكية','أقساط كريديت','تحديث تلقائي وخصوصية']},
+ en:{name:'WalletWise',desc:'Expenses, accounts and installments in one place',tag:'Money',chips:['Bank message','Monthly installment','Account balance','8 themes'],features:['Separate accounts','Add from bank SMS','Credit installments','Auto-update and privacy']},
+ download:'https://github.com/Ghidan1/Expense-tracker-apk/releases/latest/download/WalletWise.apk',page:'https://ghidan1.github.io/Expense-tracker-apk/'},
+{id:'sharek',cat:'tools',c:'#7c3aed',c2:'#a855f7',soft:'#f0e7fd',icon:'icons/sharek.png',
+ ar:{name:'شارِك',desc:'مشاركة ملفات من موبايل لموبايل ولابتوب من غير إنترنت',tag:'أدوات',chips:['QR','نفس الواي فاي','من غير كابل','تأكيد قبل الاستلام'],features:['موبايل لموبايل','موبايل للابتوب بالمتصفح','سرعة وتقدم النقل','نصوص وروابط']},
+ en:{name:'Sharek',desc:'Share files phone-to-phone and to laptop without internet',tag:'Tools',chips:['QR code','Same Wi-Fi','No cable','Confirm first'],features:['Phone to phone','Phone to laptop browser','Speed and progress','Text and links']},
+ download:'https://github.com/Ghidan1/sharek/releases/download/v1.0.0/app-debug.apk',page:'https://github.com/Ghidan1/sharek'},
+{id:'khatwa',cat:'productivity',c:'#d97706',c2:'#f59e0b',soft:'#fff0d6',icon:'icons/khatwa.png',
+ ar:{name:'خطوة',desc:'مهام وأهداف بالصوت العربي ومراجعة قبل الحفظ',tag:'إنتاجية',chips:['قول المهمة','بكرة 9 صباحًا','هدف الأسبوع','تركيز'],features:['إدخال صوتي عربي','مهام مرتبطة بالصلاة','مؤقت تركيز','ودجت ونسخ احتياطي']},
+ en:{name:'Khatwa',desc:'Tasks and goals with Arabic voice and review before saving',tag:'Productivity',chips:['Say the task','Tomorrow 9am','Weekly goal','Focus'],features:['Arabic voice entry','Prayer-linked tasks','Focus timer','Widget and backup']},
+ download:'https://github.com/Ghidan1/khatwa/releases/download/v1.1.0/app-debug.apk',page:'https://github.com/Ghidan1/khatwa'},
+{id:'taqsima',cat:'tools',c:'#16a34a',c2:'#22c55e',soft:'#dcf5e3',icon:'icons/taqsima.png',
+ ar:{name:'تقسيمة',desc:'تقسيم فرق كورة وحساب ملعب ونجم ماتش',tag:'أدوات',chips:['فرق متوازنة','3-0 ينهي الماتش','نجم الماتش','حساب الملعب'],features:['حضور وضيوف','2 إلى 4 فرق','مؤقت ونتيجة','مين دفع ومين لسه']},
+ en:{name:'Taqsima',desc:'Football team splitter, court accounting and man of the match',tag:'Tools',chips:['Balanced teams','3-0 ends it','Man of match','Court costs'],features:['Attendance and guests','2 to 4 teams','Timer and score','Who paid']},
+ download:'https://github.com/Ghidan1/taqsima/releases/download/v2.0.2/app-debug.apk',page:'https://github.com/Ghidan1/taqsima'},
+{id:'georemind',cat:'productivity',c:'#0284c7',c2:'#38bdf8',soft:'#e0f2fe',icon:'icons/georemind.png',
+ ar:{name:'فكرني هنا',desc:'تذكير لما توصل أو تسيب مكان معين',tag:'إنتاجية',chips:['وصلت البيت','سيبت الشغل','نطاق المكان','تنبيه في وقته'],features:['وصول ومغادرة','نطاق قابل للتعديل','تكرار أو مرة واحدة','بياناتك على موبايلك']},
+ en:{name:'GeoRemind',desc:'Reminders when you arrive at or leave a place',tag:'Productivity',chips:['Arrived home','Left work','Place radius','On-time alert'],features:['Arrival and departure','Adjustable radius','Recurring or one-shot','Data stays local']},
+ download:'https://github.com/Ghidan1/georemind/releases/download/v1.1.0/app-debug.apk',page:'https://github.com/Ghidan1/georemind'},
+{id:'vela',cat:'tools',c:'#475569',c2:'#64748b',soft:'#e8edf3',icon:'icons/vela.png',
+ ar:{name:'Vela',desc:'متصفح خفيف بيحجب الإعلانات والتتبع',tag:'أدوات',chips:['حجب إعلانات','وضع خاص','وضع سطح مكتب','خفيف وسريع'],features:['حجب على مستوى الطلبات','تبويبات عادية وخاصة','إشارات مرجعية محلية','عربي وإنجليزي']},
+ en:{name:'Vela',desc:'A light browser that blocks ads and trackers',tag:'Tools',chips:['Ad blocking','Private mode','Desktop mode','Light and fast'],features:['Request-level blocking','Normal and private tabs','Local bookmarks','Arabic and English']},
+ download:'https://github.com/Ghidan1/vela-browser/releases/download/v1.0.1/app-debug.apk',page:'https://github.com/Ghidan1/vela-browser'},
+{id:'tasbih',cat:'health',c:'#b45309',c2:'#d97706',soft:'#fdeeda',icon:'icons/tasbih.png',
+ ar:{name:'تسبيح',desc:'عداد ذكر بسيط وهادي على موبايلك',tag:'روحانيات',chips:['سبحان الله','الحمد لله','الله أكبر','عداد هادي'],features:['بسيط وخفيف','من غير إنترنت','أهداف ذكر','بياناتك على موبايلك']},
+ en:{name:'Tasbih',desc:'A simple calm dhikr counter on your phone',tag:'Spiritual',chips:['Subhan Allah','Alhamdulillah','Allahu Akbar','Calm counter'],features:['Simple and light','No internet needed','Dhikr goals','Data stays local']},
+ download:'https://github.com/Ghidan1/tasbih/releases/download/v1.1.0/app-debug.apk',page:'https://github.com/Ghidan1/tasbih'}
+];
+const CATS={all:{ar:'الكل',en:'All'},health:{ar:'صحة وروحانيات',en:'Health'},money:{ar:'فلوس',en:'Money'},productivity:{ar:'إنتاجية',en:'Productivity'},tools:{ar:'أدوات',en:'Tools'}};
+let lang='ar',filter='all',current=0;
+const grid=document.getElementById('grid'),filters=document.getElementById('filters'),hero=document.getElementById('heroIcons');
+function renderFilters(){filters.innerHTML='';Object.entries(CATS).forEach(([id,label])=>{const b=document.createElement('button');b.textContent=label[lang];b.className=filter===id?'on':'';b.onclick=()=>{filter=id;renderFilters();renderGrid()};filters.appendChild(b)})}
+function renderHero(){hero.innerHTML='';APPS.forEach((app,i)=>{const img=document.createElement('img');img.src=app.icon;img.alt=app[lang].name;img.title=app[lang].name;img.onclick=()=>openModal(i);hero.appendChild(img)})}
+function renderGrid(){grid.innerHTML='';APPS.forEach((app,i)=>{const t=app[lang];const card=document.createElement('article');card.className='card'+(filter!=='all'&&app.cat!==filter?' hide':'');card.style.setProperty('--c',app.c);card.style.setProperty('--soft',app.soft);card.innerHTML=`<img src="${app.icon}" alt="${t.name}"><h2>${t.name}</h2><p>${t.desc}</p><span class="tag">${t.tag}</span><div class="actions"><a class="dl" href="${app.download}">${lang==='ar'?'⬇ تحميل':'⬇ Download'}</a><a class="page" href="${app.page}" target="_blank" rel="noopener">${lang==='ar'?'صفحة التطبيق':'App page'}</a></div>`;card.onclick=e=>{if(e.target.tagName!=='A')openModal(i)};grid.appendChild(card)})}
+const overlay=document.getElementById('overlay'),modal=document.getElementById('modal'),scene=document.getElementById('scene');
+function openModal(i){current=(i+APPS.length)%APPS.length;const app=APPS[current],t=app[lang];modal.style.setProperty('--c',app.c);modal.style.setProperty('--c2',app.c2);modal.style.setProperty('--soft',app.soft);document.getElementById('sceneIcon').src=app.icon;document.getElementById('sceneIcon').alt=t.name;['chip1','chip2','chip3','chip4'].forEach((id,j)=>document.getElementById(id).textContent=t.chips[j]);document.getElementById('mTitle').textContent=t.name;document.getElementById('mDesc').textContent=t.desc;document.getElementById('mFeatures').innerHTML=t.features.map(f=>`<div>${f}</div>`).join('');document.getElementById('mDownload').href=app.download;document.getElementById('mPage').href=app.page;scene.querySelectorAll('.spark').forEach(s=>s.remove());for(let j=0;j<14;j++){const s=document.createElement('span');s.className='spark';s.style.top=(8+Math.random()*82)+'%';s.style.insetInlineStart=(4+Math.random()*92)+'%';s.style.animationDelay=(-Math.random()*2.6)+'s';scene.appendChild(s)}overlay.classList.add('open');document.body.style.overflow='hidden';modal.scrollTop=0}
+function closeModal(){overlay.classList.remove('open');document.body.style.overflow=''}
+document.getElementById('closeBtn').onclick=closeModal;
+overlay.onclick=e=>{if(e.target===overlay)closeModal()};
+document.getElementById('nextBtn').onclick=()=>openModal(current+1);
+document.getElementById('prevBtn').onclick=()=>openModal(current-1);
+document.addEventListener('keydown',e=>{if(!overlay.classList.contains('open'))return;if(e.key==='Escape')closeModal();if(e.key==='ArrowLeft')openModal(current+(lang==='ar'?1:-1));if(e.key==='ArrowRight')openModal(current+(lang==='ar'?-1:1))});
+let touchX=null;modal.addEventListener('touchstart',e=>touchX=e.touches[0].clientX,{passive:true});modal.addEventListener('touchend',e=>{if(touchX===null)return;const dx=e.changedTouches[0].clientX-touchX;if(Math.abs(dx)>70)openModal(current+(dx<0?1:-1));touchX=null},{passive:true});
+document.querySelectorAll('[data-en]').forEach(el=>el.dataset.ar=el.innerHTML);
+const langBtn=document.getElementById('langBtn');
+langBtn.onclick=()=>{lang=lang==='ar'?'en':'ar';document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.title=lang==='ar'?'تطبيقات أحمد غيضان — كل تطبيقاتي في مكان واحد':'Ahmed Ghidan Apps — all my apps in one place';langBtn.textContent=lang==='ar'?'🌐 English':'🌐 العربية';document.querySelectorAll('[data-en]').forEach(el=>el.innerHTML=lang==='en'?el.dataset.en:el.dataset.ar);renderFilters();renderHero();renderGrid();if(overlay.classList.contains('open'))openModal(current)};
+renderFilters();renderHero();renderGrid();
+</script>
+</body>
+</html>
