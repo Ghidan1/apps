@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>تطبيقات أحمد غيضان — كل تطبيقاتي في مكان واحد</title>
-<meta name="description" content="كل تطبيقات أحمد غيضان المجانية في مكان واحد: دوايا، WalletWise، شارِك، خطوة، تقسيمة، فكرني هنا، Vela، تسبيح. خفيفة وبسيطة وبياناتك على موبايلك.">
+<title>GhidanLab — تطبيقات أحمد غيضان</title>
+<meta name="description" content="GhidanLab — كل تطبيقات أحمد غيضان المجانية في مكان واحد: دوايا، WalletWise، شارِك، خطوة، تقسيمة، فكرني هنا، Vela، تسبيح. خفيفة وبسيطة وبياناتك على موبايلك.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="تطبيقات أحمد غيضان — كل تطبيقاتي في مكان واحد">
+<meta property="og:title" content="GhidanLab — تطبيقات أحمد غيضان">
 <meta property="og:description" content="دوايا، WalletWise، شارِك، خطوة، تقسيمة، فكرني هنا، Vela، تسبيح. تطبيقات مجانية خفيفة وبياناتك على موبايلك.">
 <meta property="og:url" content="https://ghidan1.github.io/apps/">
 <meta property="og:image" content="https://ghidan1.github.io/apps/og.jpg">
@@ -94,7 +94,7 @@ main{padding:14px 10px 4px}.filters{flex-wrap:nowrap;overflow-x:auto;justify-con
 <header>
 <div class="topbar"><button class="lang" id="langBtn">🌐 English</button></div>
 <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
-<h1 data-en="Ahmed Ghidan Apps">تطبيقات أحمد غيضان</h1>
+<h1 dir="ltr">Ghidan<span style="color:#ffd166">Lab</span></h1>
 <p data-en="Free light apps, your data stays on your phone. Tap any card to see it come alive.">تطبيقات مجانية خفيفة، وبياناتك على موبايلك. دوس على أي كارت وشوفه بيتحرك.</p>
 
 </header>
@@ -102,7 +102,7 @@ main{padding:14px 10px 4px}.filters{flex-wrap:nowrap;overflow-x:auto;justify-con
 <div class="filters" id="filters"></div>
 <div class="grid" id="grid"></div>
 </main>
-<footer><span data-en="© 2026 Ahmed Ghidan · Made with love in Egypt">© 2026 أحمد غيضان · صُنع بحب في مصر</span></footer>
+<footer><span data-en="GhidanLab · © 2026 Ahmed Ghidan · Made with love in Egypt">GhidanLab · © 2026 أحمد غيضان · صُنع بحب في مصر</span></footer>
 
 <div class="overlay" id="overlay" role="dialog" aria-modal="true">
 <div class="modal" id="modal">
@@ -175,7 +175,7 @@ document.addEventListener('keydown',e=>{if(!overlay.classList.contains('open'))r
 let touchX=null;modal.addEventListener('touchstart',e=>touchX=e.touches[0].clientX,{passive:true});modal.addEventListener('touchend',e=>{if(touchX===null)return;const dx=e.changedTouches[0].clientX-touchX;if(Math.abs(dx)>70)openModal(current+(dx<0?1:-1));touchX=null},{passive:true});
 document.querySelectorAll('[data-en]').forEach(el=>el.dataset.ar=el.innerHTML);
 const langBtn=document.getElementById('langBtn');
-langBtn.onclick=()=>{lang=lang==='ar'?'en':'ar';document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.title=lang==='ar'?'تطبيقات أحمد غيضان — كل تطبيقاتي في مكان واحد':'Ahmed Ghidan Apps — all my apps in one place';langBtn.textContent=lang==='ar'?'🌐 English':'🌐 العربية';document.querySelectorAll('[data-en]').forEach(el=>el.innerHTML=lang==='en'?el.dataset.en:el.dataset.ar);renderFilters();renderGrid();if(overlay.classList.contains('open'))openModal(current)};
+langBtn.onclick=()=>{lang=lang==='ar'?'en':'ar';document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.title=lang==='ar'?'GhidanLab — تطبيقات أحمد غيضان':'GhidanLab — Ahmed Ghidan apps';langBtn.textContent=lang==='ar'?'🌐 English':'🌐 العربية';document.querySelectorAll('[data-en]').forEach(el=>el.innerHTML=lang==='en'?el.dataset.en:el.dataset.ar);renderFilters();renderGrid();if(overlay.classList.contains('open'))openModal(current)};
 renderFilters();renderGrid();
 </script>
 </body>
